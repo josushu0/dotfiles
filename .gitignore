@@ -1,0 +1,15 @@
+# Historial de nushell
+nushell/.config/nushell/history.txt
+nushell/.config/nushell/history.sqlite3*
+
+# Respaldos
+*.bak*
+*-back.json
+
+# Cuenta CalDAV de noctalia (datos privados)
+noctalia/.config/noctalia/caldav.toml
+
+# Temas generados por noctalia (se regeneran al cambiar el fondo/tema)
+ghostty/.config/ghostty/themes/noctalia
+umbriel/.config/umbriel/noctalia.toml
+noctalia/.config/noctalia/colors.json
