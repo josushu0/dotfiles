@@ -546,10 +546,7 @@ umbriel_overview_type_to_launch_enabled = false
     [shell.screenshot]
     annotate = false
     append_mode_suffix = true
-    close_on_copy = true
-    close_on_save = true
     confirm_region = false
-    copy_on_close = false
     copy_to_clipboard = true
     directory = ""
     filename_pattern = ""
