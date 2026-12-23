@@ -5,7 +5,7 @@ $env.config.show_banner = false
 
 # variables
 $env.STARSHIP_CONFIG = $env.HOME + '/.config/starship/starship.toml'
-$env.EDITOR = 'zeditor'
+$env.EDITOR = 'zed --wait'
 $env.WONDERFUL_TOOLCHAIN = '/opt/wonderful'
 $env.BLOCKSDS = '/opt/wonderful/thirdparty/blocksds/core'
 $env.BLOCKSDSEXT = '/opt/wonderful/thirdparty/blocksds/external'
