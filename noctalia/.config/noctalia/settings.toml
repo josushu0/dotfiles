@@ -97,13 +97,13 @@ refresh_minutes = 15
 
     [calendar.reminders]
     all_day_digest_time = "09:00"
-    default_lead_minutes = 10
+    default_lead_minutes = 5
     enabled = true
     use_event_reminders = true
 
 [control_center]
 hidden_tabs = []
-show_avatar_border = true
+show_avatar_border = false
 show_session_button = true
 show_shortcut_labels = true
 sidebar = "compact"
@@ -136,7 +136,7 @@ width = 700
     type = "notification"
 
     [[control_center.shortcuts]]
-    type = "power_profile"
+    type = "dark_mode"
 
 [desktop_widgets]
 enabled = false
@@ -423,7 +423,7 @@ enabled = []
 
 [shell]
 app_icon_color = "error"
-avatar_path = ""
+avatar_path = "~/.config/noctalia/avatar-perfil.png"
 button_borders = true
 card_borders = true
 circular_avatar = true
@@ -461,9 +461,9 @@ show_close_buttons = true
 show_location = true
 telemetry_enabled = true
 time_format = "{:%H:%M}"
-umbriel_audio_provider_enabled = false
-umbriel_overview_close_on_launch_enabled = false
-umbriel_overview_type_to_launch_enabled = false
+umbriel_audio_provider_enabled = true
+umbriel_overview_close_on_launch_enabled = true
+umbriel_overview_type_to_launch_enabled = true
 
     [shell.animation]
     enabled = true
@@ -502,6 +502,9 @@ umbriel_overview_type_to_launch_enabled = false
 
         [shell.launcher.panels]
         ignored = [ "polkit", "setup-wizard", "test", "launcher" ]
+
+        [shell.launcher.providers.session]
+        global = true
 
     [shell.mpris]
     blacklist = []
@@ -695,8 +698,8 @@ terminal_colors = "palette"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "ghostty", "niri", "starship" ]
-    community_ids = [ "zen-browser" ]
+    builtin_ids = [ "ghostty", "umbriel" ]
+    community_ids = []
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -720,6 +723,9 @@ transition_on_startup = true
     order = "random"
     pause_on_fullscreen = false
     recursive = false
+
+    [wallpaper.default]
+    path = "~/Pictures/Wallpapers/wallhaven_4y6od0.jpg"
 
 [weather]
 effects = true
