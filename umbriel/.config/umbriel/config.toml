@@ -206,6 +206,7 @@ refocus_raises = false # Refocused windows (workspace/output switches, unfocusin
 "Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 "Alt+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
+"Ctrl+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
 
 # Focus and movement
 "Mod+Left" = "window-focus-left"
